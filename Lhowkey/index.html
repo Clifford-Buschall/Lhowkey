@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Emmanuel Opoku – Presenter, Blogger, Media Marketer &amp; Video Editor. Creating Impact Through Media, Creativity, and Digital Storytelling." />
+  <meta name="keywords" content="Emmanuel Opoku, Presenter, Blogger, Media Marketer, Video Editor, Ghana, Digital Storytelling" />
+  <meta name="author" content="Emmanuel Opoku" />
+  <meta property="og:title" content="Emmanuel Opoku | Media Personality &amp; Digital Storyteller" />
+  <meta property="og:description" content="Creating Impact Through Media, Creativity, and Digital Storytelling." />
+  <meta property="og:type" content="website" />
+  <title>Emmanuel Opoku | Media Personality &amp; Digital Storyteller</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">EO</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Emmanuel Opoku home">
+        <span class="logo-mark">EO</span>
+        <span class="logo-text">Emmanuel Opoku</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#blog">Updates</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#achievements" class="mobile-link">Achievements</a></li>
+        <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+        <li><a href="#blog" class="mobile-link">Updates</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <!-- Floating media-icon particles -->
+      <div class="hero-particles" aria-hidden="true">
+        <i class="fa-solid fa-play particle p1"></i>
+        <i class="fa-solid fa-microphone particle p2"></i>
+        <i class="fa-solid fa-video particle p3"></i>
+        <i class="fa-solid fa-pen-nib particle p4"></i>
+        <i class="fa-solid fa-broadcast-tower particle p5"></i>
+        <i class="fa-solid fa-camera particle p6"></i>
+        <i class="fa-solid fa-hashtag particle p7"></i>
+        <i class="fa-solid fa-film particle p8"></i>
+      </div>
+
+      <!-- Diagonal colour split -->
+      <div class="hero-split" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Portrait -->
+        <div class="hero-image-wrap" data-reveal="fade-right">
+          <div class="hero-avatar" aria-label="Emmanuel Opoku portrait">
+            <div class="avatar-placeholder">
+              <img src="images/424596484_698422022496102_1105650253331249351_n.jpg" alt="Emmanuel Opoku" class="avatar-photo" />
+            </div>
+            <div class="avatar-ring ring-1" aria-hidden="true"></div>
+            <div class="avatar-ring ring-2" aria-hidden="true"></div>
+          </div>
+          <!-- Social chips beside avatar -->
+          <div class="hero-social-chips" aria-label="Social media links">
+            <a href="https://www.tiktok.com/@lhowkey_" target="_blank" rel="noopener" class="social-chip chip-tiktok" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com/share/17EuViRjM1/?mibextid=wwXIfr" target="_blank" rel="noopener" class="social-chip chip-fb" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/lhowkey_official" target="_blank" rel="noopener" class="social-chip chip-ig" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Text content -->
+        <div class="hero-text" data-reveal="fade-left">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Media Personality &amp; Digital Storyteller
+          </p>
+          <h1 id="hero-heading" class="hero-name">
+            Emmanuel<br><span class="name-accent">Opoku</span>
+          </h1>
+
+          <!-- Animated role rotator -->
+          <div class="role-rotator" aria-live="polite" aria-label="Professional roles">
+            <span class="role-prefix">I am a </span>
+            <span class="role-display" id="roleDisplay">Presenter</span>
+          </div>
+
+          <p class="hero-tagline">"Creating Impact Through Media,<br>Creativity, and Digital Storytelling."</p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact Me
+            </a>
+            <a href="#portfolio" class="btn btn-outline">
+              <i class="fa-solid fa-folder-open" aria-hidden="true"></i> View Portfolio
+            </a>
+          </div>
+
+          <!-- Quick stats -->
+          <div class="hero-stats" aria-label="Key statistics">
+            <div class="stat">
+              <span class="stat-num counter" data-target="50">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Clients Served</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num counter" data-target="120">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Projects Done</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-num counter" data-target="5">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">My Story</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Bio card -->
+          <div class="about-card glass-card" data-reveal="fade-right">
+            <div class="about-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h3>Who I Am</h3>
+            <p>Emmanuel Opoku is a passionate Presenter, Blogger, Media Marketer, and Video Editor dedicated to helping brands, businesses, and individuals communicate effectively through engaging content and digital media.</p>
+            <p>With a deep love for storytelling, Emmanuel began his journey by exploring the intersection of technology and creativity — using cameras, microphones, and digital platforms to bring ideas to life.</p>
+          </div>
+
+          <!-- Passion card -->
+          <div class="about-card glass-card" data-reveal="fade-up">
+            <div class="about-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-fire"></i>
+            </div>
+            <h3>My Passion</h3>
+            <p>Media and communication are more than work — they are a calling. Emmanuel believes every brand has a unique story worth telling, and he channels his energy into finding that story and amplifying it across digital channels.</p>
+            <p>From crafting compelling scripts to editing stunning visuals, he brings precision and passion to every project he touches.</p>
+          </div>
+
+          <!-- Mission card -->
+          <div class="about-card glass-card" data-reveal="fade-left">
+            <div class="about-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3>My Mission</h3>
+            <p>To empower businesses and individuals through modern media tools — informing, inspiring, and connecting audiences through content that truly resonates.</p>
+            <p>Emmanuel leverages expertise in content creation, marketing, and visual storytelling to deliver measurable results for every client and partner he works with.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES / WHAT I DO ========== -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Expertise</span>
+          <h2 id="services-heading" class="section-title">What I Do</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+          <p class="section-subtitle">A versatile skill set built to serve your brand at every touchpoint.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service Cards -->
+          <article class="service-card" data-reveal="fade-up" data-delay="0">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3>Media Marketing</h3>
+            <p>Strategic media campaigns that put your brand in front of the right audience at the right time across every major platform.</p>
+            <span class="service-tag">Strategy · Growth</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="100">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-film"></i></div>
+            <h3>Video Editing</h3>
+            <p>Professional post-production — cuts, colour grading, motion graphics, and sound design that give your footage a polished, cinematic finish.</p>
+            <span class="service-tag">Post-Production · Visuals</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="200">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-pen-to-square"></i></div>
+            <h3>Content Creation</h3>
+            <p>From scripts and articles to social posts and video concepts — content built to engage, educate, and convert your target audience.</p>
+            <span class="service-tag">Writing · Creative Direction</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="0">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-blog"></i></div>
+            <h3>Blogging</h3>
+            <p>SEO-driven, long-form blog content that establishes you as an authority in your niche and drives consistent organic traffic.</p>
+            <span class="service-tag">SEO · Authority</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="100">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-calendar-check"></i></div>
+            <h3>Event Coverage</h3>
+            <p>On-the-ground photography, videography, and live coverage that captures the energy of your event for lasting digital impact.</p>
+            <span class="service-tag">Photography · Live Media</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="200">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-share-nodes"></i></div>
+            <h3>Social Media Management</h3>
+            <p>End-to-end management of your social presence — scheduling, community engagement, analytics, and campaign optimisation.</p>
+            <span class="service-tag">Management · Analytics</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="0">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Digital Branding</h3>
+            <p>Building cohesive visual identities and brand voices that resonate across digital channels and leave a memorable impression.</p>
+            <span class="service-tag">Identity · Design</span>
+          </article>
+
+          <article class="service-card" data-reveal="fade-up" data-delay="100">
+            <div class="service-icon" aria-hidden="true"><i class="fa-solid fa-microphone-lines"></i></div>
+            <h3>Public Presentation</h3>
+            <p>Hosting, MC-ing, and public speaking for events, conferences, product launches, and corporate functions with professionalism.</p>
+            <span class="service-tag">Hosting · MC</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section id="achievements" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Milestones</span>
+          <h2 id="achievements-heading" class="section-title">Achievements &amp; Highlights</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-item" data-reveal="fade-up" data-delay="0">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-rocket"></i></div>
+            <div class="ach-content">
+              <h3>Multi-Platform Campaign Success</h3>
+              <p>Successfully managed and executed multiple integrated social media campaigns simultaneously, driving measurable growth in audience reach and engagement for diverse clients.</p>
+            </div>
+          </div>
+
+          <div class="achievement-item" data-reveal="fade-up" data-delay="100">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-eye"></i></div>
+            <div class="ach-content">
+              <h3>Thousands of Views Reached</h3>
+              <p>Created compelling video content that organically reached thousands of viewers across YouTube, TikTok, and Instagram Reels, building a loyal and engaged digital audience.</p>
+            </div>
+          </div>
+
+          <div class="achievement-item" data-reveal="fade-up" data-delay="200">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+            <div class="ach-content">
+              <h3>Active Online Community Built</h3>
+              <p>Grew and nurtured an active follower community across multiple social platforms through consistent, value-driven content and authentic audience interaction.</p>
+            </div>
+          </div>
+
+          <div class="achievement-item" data-reveal="fade-up" data-delay="0">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></div>
+            <div class="ach-content">
+              <h3>Brand Visibility Elevated</h3>
+              <p>Assisted businesses of varying sizes with strengthening their digital footprint — delivering strategic content that boosted brand visibility and customer acquisition.</p>
+            </div>
+          </div>
+
+          <div class="achievement-item" data-reveal="fade-up" data-delay="100">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-handshake"></i></div>
+            <div class="ach-content">
+              <h3>Organisational Media Partnerships</h3>
+              <p>Collaborated with clients and organisations on impactful media promotion projects, covering events, product launches, and brand campaigns with professionalism.</p>
+            </div>
+          </div>
+
+          <div class="achievement-item" data-reveal="fade-up" data-delay="200">
+            <div class="ach-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></div>
+            <div class="ach-content">
+              <h3>Recognised Media Personality</h3>
+              <p>Established a recognisable personal brand across Ghana's digital media landscape, earning trust and recognition as a go-to voice for quality content and media services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PORTFOLIO ========== -->
+    <section id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">My Work</span>
+          <h2 id="portfolio-heading" class="section-title">Portfolio</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+          <p class="section-subtitle">A selection of projects across media, marketing, and content creation.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="portfolio-filters" role="tablist" aria-label="Portfolio categories">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="video" role="tab" aria-selected="false">Video Editing</button>
+          <button class="filter-btn" data-filter="social" role="tab" aria-selected="false">Social Media</button>
+          <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+          <button class="filter-btn" data-filter="event" role="tab" aria-selected="false">Events</button>
+          <button class="filter-btn" data-filter="blog" role="tab" aria-selected="false">Blogging</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Portfolio items -->
+          <article class="portfolio-item" data-category="video" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder video-bg">
+                <i class="fa-solid fa-play-circle" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Video Editing</span>
+                <h3>Brand Promo Reel</h3>
+                <p>A 90-second cinematic brand promo for a local fashion label, featuring colour grading and motion graphics.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Brand Promo Reel project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="social" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder social-bg">
+                <i class="fa-solid fa-chart-bar" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Social Media</span>
+                <h3>Growth Campaign</h3>
+                <p>30-day Instagram &amp; TikTok campaign that grew a client's follower count by 40% through targeted content strategy.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Growth Campaign project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="design" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder design-bg">
+                <i class="fa-solid fa-palette" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Design</span>
+                <h3>Brand Identity Kit</h3>
+                <p>Complete visual identity package including logo variants, colour palette, typography guide, and social media templates.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Brand Identity Kit project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="event" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder event-bg">
+                <i class="fa-solid fa-camera" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Event Coverage</span>
+                <h3>Tech Summit 2025</h3>
+                <p>Full photo and video coverage of a regional technology summit including highlight reel and same-day social delivery.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Tech Summit 2025 project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="blog" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder blog-bg">
+                <i class="fa-solid fa-newspaper" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Blogging</span>
+                <h3>Digital Africa Series</h3>
+                <p>A 12-part blog series covering digital transformation across African markets — garnering thousands of monthly readers.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Digital Africa Series project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-item" data-category="video" data-reveal="fade-up">
+            <div class="portfolio-thumb">
+              <div class="thumb-placeholder video-bg">
+                <i class="fa-solid fa-clapperboard" aria-hidden="true"></i>
+              </div>
+              <div class="portfolio-overlay">
+                <span class="portfolio-cat">Video Editing</span>
+                <h3>Product Launch Film</h3>
+                <p>A polished product reveal video with motion typography, sound design, and social-optimised cuts for multiple platforms.</p>
+                <a href="#contact" class="portfolio-link" aria-label="View Product Launch Film project">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 id="skills-heading" class="section-title">Skills</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-col" data-reveal="fade-right">
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-film" aria-hidden="true"></i> Video Editing</span>
+                <span class="skill-pct">92%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" aria-label="Video Editing 92%">
+                <div class="skill-fill" data-width="92"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Social Media Marketing</span>
+                <span class="skill-pct">88%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Social Media Marketing 88%">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Content Creation</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Content Creation 90%">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-col" data-reveal="fade-left">
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-microphone" aria-hidden="true"></i> Public Speaking</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Public Speaking 85%">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-blog" aria-hidden="true"></i> Blogging</span>
+                <span class="skill-pct">87%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="87" aria-valuemin="0" aria-valuemax="100" aria-label="Blogging 87%">
+                <div class="skill-fill" data-width="87"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-paintbrush" aria-hidden="true"></i> Graphic Design</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Graphic Design 80%">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-meta">
+                <span class="skill-name"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Digital Branding</span>
+                <span class="skill-pct">86%</span>
+              </div>
+              <div class="skill-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100" aria-label="Digital Branding 86%">
+                <div class="skill-fill" data-width="86"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Social Proof</span>
+          <h2 id="testimonials-heading" class="section-title">What Clients Say</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="testimonials-track-wrap">
+          <div class="testimonials-track" id="testimonialsTrack" aria-live="polite">
+            <!-- Testimonial cards -->
+            <div class="testimonial-card glass-card" role="article">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                <p>"Emmanuel brought our brand story to life in a way we never imagined. The video he edited for our product launch was simply stunning — it generated more engagement than any content we'd ever posted."</p>
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">AK</div>
+                <div>
+                  <strong>Akosua Mensah</strong>
+                  <span>CEO, Luxe Styles Ghana</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="article">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                <p>"Working with Emmanuel on our social media strategy was a game-changer. His knowledge of trends and his ability to create content that actually connects with audiences is second to none."</p>
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">KB</div>
+                <div>
+                  <strong>Kwame Boateng</strong>
+                  <span>Founder, TechHub Accra</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="article">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                <p>"Emmanuel MC'd our annual corporate event with such poise and energy. He kept the audience engaged throughout. We've already booked him for next year. Highly professional and incredibly talented."</p>
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">EO</div>
+                <div>
+                  <strong>Esi Owusu</strong>
+                  <span>Events Manager, Goldfield Corp</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="article">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                <p>"The blog content Emmanuel produced for us skyrocketed our website traffic. Every article was well-researched, SEO-optimised, and genuinely valuable to our readers. A true content professional."</p>
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">NA</div>
+                <div>
+                  <strong>Nana Asante</strong>
+                  <span>Marketing Director, Prestige Finance</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card glass-card" role="article">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <blockquote>
+                <p>"Emmanuel redesigned our entire digital brand presence from scratch. From our logo to our social media templates — everything looks cohesive, modern, and professional. Our customers have noticed the difference."</p>
+              </blockquote>
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">FA</div>
+                <div>
+                  <strong>Fiifi Antwi</strong>
+                  <span>Owner, Antwi Construction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel controls -->
+          <div class="testimonial-controls" aria-label="Testimonial navigation">
+            <button class="tcontrol prev" id="tPrev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="testimonial-dots" id="tDots" aria-label="Testimonial indicators"></div>
+            <button class="tcontrol next" id="tNext" aria-label="Next testimonial">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Visual Moments</span>
+          <h2 id="gallery-heading" class="section-title">Gallery</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item g-wide" data-reveal="fade-up" data-delay="0" tabindex="0" role="button" aria-label="Open gallery image: On-Air Session">
+            <div class="gal-placeholder gal-1"><i class="fa-solid fa-broadcast-tower"></i><span>On-Air Session</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-item" data-reveal="fade-up" data-delay="50" tabindex="0" role="button" aria-label="Open gallery image: Behind the Lens">
+            <div class="gal-placeholder gal-2"><i class="fa-solid fa-camera"></i><span>Behind the Lens</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-item" data-reveal="fade-up" data-delay="100" tabindex="0" role="button" aria-label="Open gallery image: Edit Suite">
+            <div class="gal-placeholder gal-3"><i class="fa-solid fa-sliders"></i><span>Edit Suite</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-item" data-reveal="fade-up" data-delay="150" tabindex="0" role="button" aria-label="Open gallery image: Event MC">
+            <div class="gal-placeholder gal-4"><i class="fa-solid fa-microphone-lines"></i><span>Event MC</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-item g-wide" data-reveal="fade-up" data-delay="200" tabindex="0" role="button" aria-label="Open gallery image: Content Production">
+            <div class="gal-placeholder gal-5"><i class="fa-solid fa-clapperboard"></i><span>Content Production</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+          <div class="gallery-item" data-reveal="fade-up" data-delay="250" tabindex="0" role="button" aria-label="Open gallery image: Team Collab">
+            <div class="gal-placeholder gal-6"><i class="fa-solid fa-people-carry-box"></i><span>Team Collab</span></div>
+            <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox" hidden>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="lightbox-content" id="lightboxContent"></div>
+      </div>
+    </section>
+
+    <!-- ========== BLOG / LATEST UPDATES ========== -->
+    <section id="blog" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Stay Informed</span>
+          <h2 id="blog-heading" class="section-title">Latest Updates</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card" data-reveal="fade-up" data-delay="0">
+            <div class="blog-thumb blog-t1"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <div class="blog-body">
+              <span class="blog-tag">Media Trends</span>
+              <h3><a href="#blog">Short-Form Video is Reshaping Brand Communication in 2026</a></h3>
+              <p>How TikTok, Reels, and YouTube Shorts are fundamentally changing the way brands connect with audiences — and what you need to do right now.</p>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> June 5, 2026</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 5 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card" data-reveal="fade-up" data-delay="100">
+            <div class="blog-thumb blog-t2"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+            <div class="blog-body">
+              <span class="blog-tag">Marketing Insights</span>
+              <h3><a href="#blog">5 Content Marketing Mistakes Killing Your ROI</a></h3>
+              <p>Avoid these common pitfalls that cost brands thousands in wasted effort — and learn the simple fixes that turn content into conversions.</p>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> May 28, 2026</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 7 min read</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card" data-reveal="fade-up" data-delay="200">
+            <div class="blog-thumb blog-t3"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
+            <div class="blog-body">
+              <span class="blog-tag">Content Tips</span>
+              <h3><a href="#blog">How to Plan a Month of Content in a Single Afternoon</a></h3>
+              <p>A practical, battle-tested content calendar system that keeps your social feed consistent, strategic, and stress-free — even as a one-person brand.</p>
+              <div class="blog-meta">
+                <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> May 15, 2026</span>
+                <span><i class="fa-regular fa-clock" aria-hidden="true"></i> 6 min read</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 id="contact-heading" class="section-title">Let's Work Together</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+          <p class="section-subtitle">Have a project in mind? Reach out — Emmanuel is ready to help your story reach the world.</p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Info -->
+          <div class="contact-info" data-reveal="fade-right">
+            <div class="contact-card glass-card">
+              <h3>Contact Details</h3>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+233592288524">+233 592 288 524</a>
+                  <a href="tel:+233549074236">+233 549 074 236</a>
+                  <a href="tel:+233500279047">+233 500 279 047</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:o.emma2606@gmail.com">o.emma2606@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="contact-label">WhatsApp</span>
+                  <a href="https://wa.me/233592288524" target="_blank" rel="noopener" class="whatsapp-btn">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-socials" aria-label="Social media">
+                <a href="https://www.tiktok.com/@lhowkey_" target="_blank" rel="noopener" aria-label="TikTok">
+                  <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://www.facebook.com/share/17EuViRjM1/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/lhowkey_official" target="_blank" rel="noopener" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap" data-reveal="fade-left">
+            <div class="glass-card form-card">
+              <h3>Send a Message</h3>
+              <div class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="fname">Full Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="fname" name="fname" placeholder="Your full name" required autocomplete="name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="femail">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="femail" name="femail" placeholder="your@email.com" required autocomplete="email" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="fsubject">Subject</label>
+                  <input type="text" id="fsubject" name="fsubject" placeholder="What's this about?" />
+                </div>
+                <div class="form-group">
+                  <label for="fmessage">Message <span aria-hidden="true">*</span></label>
+                  <textarea id="fmessage" name="fmessage" rows="5" placeholder="Tell Emmanuel about your project..." required></textarea>
+                </div>
+                <button type="button" class="btn btn-primary btn-full" id="formSubmit">
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+                </button>
+                <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+                  <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                  Message sent! Emmanuel will be in touch soon.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <div class="footer-logo">EO</div>
+          <p>Emmanuel Opoku — Presenter, Blogger,<br>Media Marketer &amp; Video Editor.</p>
+          <p class="footer-tagline">"Creating Impact Through Media, Creativity,<br>and Digital Storytelling."</p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Services Links -->
+        <nav class="footer-nav" aria-label="Services navigation">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="#services">Video Editing</a></li>
+            <li><a href="#services">Media Marketing</a></li>
+            <li><a href="#services">Content Creation</a></li>
+            <li><a href="#services">Blogging</a></li>
+            <li><a href="#services">Digital Branding</a></li>
+          </ul>
+        </nav>
+
+        <!-- Social -->
+        <div class="footer-social-col">
+          <h4>Connect</h4>
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="https://www.tiktok.com/@lhowkey_" target="_blank" rel="noopener" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="https://www.facebook.com/share/17EuViRjM1/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/lhowkey_official" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/233592288524" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+          <a href="mailto:o.emma2606@gmail.com" class="footer-email">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i> o.emma2606@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Emmanuel Opoku. All Rights Reserved.</p>
+        <p>Crafted with <i class="fa-solid fa-heart" aria-hidden="true" style="color:#FFD54A;"></i> for impact.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
